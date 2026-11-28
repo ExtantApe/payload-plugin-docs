@@ -50,9 +50,13 @@ Docs for Payload: a docs page for every feature your site lists, made and kept u
 
 **On its own.** Docs needs the MongoDB adapter, `access.edit` and `access.review`, and at least one feature source: a `list` function you write. Drafts come from your own `generate`, or from each feature's summary and details. It doesn't import any other plugin.
 
+**Needs.** Payload `^3.80.0` as a peer dependency. No other EXTANT APE plugin is required.
+
 **Works with:**
 
 - **Roadmap** (`@extantape/payload-plugin-roadmap`): with `catalog: { docs: true }`, Roadmap's features catalog adds itself to `config.custom.docsSources` and calls `onFeatureChange` when an entry changes. No import either way, and plugin order doesn't matter.
+
+**Color Theory.** None needed. It has no screens of its own, and its collections use Payload's standard admin, which takes Color Theory's admin colors when its `applyToAdmin` option is on.
 
 **Family.** Docs is in the Library family, with Watchlist and Wikipedia, which are named but not built yet. Roadmap is in a different family (Patronage), so that pairing is "works with". The families are a working draft that may change.
 
