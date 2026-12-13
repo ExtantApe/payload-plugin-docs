@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 2026-12-13: 14-day check
+
+Nothing in `src/` or `test/` changed since the last entry, which added the four refusal tests and the duplicate-name check released in 0.1.1. The new `docs/contracts/docs-sources.md` and README sections were checked against the tests:
+
+- **Sources registered before or after Docs, read on each call:** `test/docs.test.ts` registers a `late-plugin` source after Docs, and adds a `catalog` source to `config.custom.docsSources` at run time.
+- **Duplicate names:** `checkDocs` answers `ok: false` with only a `duplicate` problem, and `syncDocs` refuses. Both are covered by the 0.1.1 tests.
+- **Needs only Payload:** `payload` is the only peer dependency, and `src/` imports no other `@extantape` package.
+
+Gaps added: none. Gaps skipped: the release and merge-bot workflows, which are CI configuration and checked when they run.
+
 ## 2026-11-26: 14-day check
 
 - Changes since 2026-11-10: three code changes landed later the same day, after the entry for the security read was written. The lint strips HTML tags, and a page slug that matches a collection name gets `-page` (47c0c43). Other plugins register feature sources at `config.custom.docsSources`, in any plugin order (a2ac7d4). `checkDocs` reports two sources with one name as a problem where it used to throw (5c041c0). After those came a README section (cc95ffb), the license line (e37e7bf), the move to `@extantape` (441f503), docs edits (decf25d, 474c9e9) and the docs-only CI gate (c2e6cac), none of which touch `src/` or `test/`.
