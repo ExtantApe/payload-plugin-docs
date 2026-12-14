@@ -1,0 +1,19 @@
+{
+  "project": "Payload",
+  "updated": "2026-12-14",
+  "items": [
+    { "id": "PAY-1", "title": "Watch for Captive Origins co/ pull requests, review, merge when purpose agreed (every 4 hours, light on GitHub calls)", "status": "now", "owner": "Claude", "updated": "2026-12-14" },
+    { "id": "PAY-2", "title": "Audit all plugin repos for Captive Origins specific code, names and defaults", "status": "now", "owner": "Claude", "updated": "2026-12-14" },
+    { "id": "PAY-3", "title": "Write Payload's own pre-push check for private terms, kids' and family names and secrets", "status": "next", "owner": "Claude", "updated": "2026-12-14" },
+    { "id": "PAY-4", "title": "Confirm the plugin repo list (44 per read-through; the cloud has 43 plugin repos and payload-parity, plus standards)", "status": "next", "owner": "Claude", "updated": "2026-12-14" },
+    { "id": "PAY-5", "title": "Import Simon's tasks K1269, K992, K895, K1312 as real cards", "status": "waiting", "owner": "owner", "blockedOn": "folder access to the export (T2)", "returnsTo": "next", "updated": "2026-12-14" },
+    { "id": "PAY-6", "title": "Review owner waits N330 to N332 and decide which return to the queue", "status": "waiting", "owner": "owner", "blockedOn": "folder access to the export (T2)", "returnsTo": "soon", "updated": "2026-12-14" },
+    { "id": "PAY-7", "title": "Weekly standards sync (next 2026-12-21); re-sync when PR 6 and PR 7 merge", "status": "soon", "owner": "Claude", "updated": "2026-12-14" },
+    { "id": "PAY-8", "title": "Monthly best-practice check, first working day of January", "status": "soon", "owner": "Claude", "updated": "2026-12-14" },
+    { "id": "PAY-9", "title": "Move these records to a private repo and register with the master board", "status": "waiting", "owner": "owner", "blockedOn": "owner creates the repo (T1)", "returnsTo": "soon", "updated": "2026-12-14" }
+  ],
+  "needsOwner": [
+    { "id": "T1", "title": "Choose a home for Payload's records", "steps": ["gh repo create ExtantApe/boards --private", "Tell Claude it exists"] },
+    { "id": "T2", "title": "Let Claude read Simon's task export", "steps": ["Approve folder access to projects-export/20261214-0925/06-payload-parity when asked"] }
+  ]
+}
