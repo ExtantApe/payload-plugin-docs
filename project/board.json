@@ -4,10 +4,10 @@
   "items": [
     {
       "id": "PAY-1",
-      "title": "Watch for Captive Origins co/ pull requests, review, merge when purpose agreed (every 4 hours, light on GitHub calls)",
+      "title": "Captive Origins co/ PR watch: scheduled every 4 hours (last run 2026-12-15 21:23 UTC, next 01:23 UTC); review and merge when purpose agreed, light on GitHub calls",
       "status": "now",
       "owner": "Claude",
-      "updated": "2026-12-14"
+      "updated": "2026-12-15"
     },
     {
       "id": "PAY-2",
