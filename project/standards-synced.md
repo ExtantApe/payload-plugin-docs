@@ -1,7 +1,7 @@
 # Standards synced
 
-Last commit of `ExtantApe/standards` read: `33f36211ed6a8cf605b4c61966e7940d7d9c0d2e` (branch `claude/onboarding-and-standards`, PR 6, not yet merged). Default branch `main` was at `8bef5b2` on the same day.
-Date: 2026-12-14. Next sync due: 2026-12-21.
-Also read, not merged: PR 7 (`board.json` standard) at `874b491`.
+Last commit of `ExtantApe/standards` synced: `a80eff3` (main). Date: 2026-12-15. Next sync due: 2026-12-22.
 
-Sync steps are in field manual section 13. On merge of PR 6, re-sync against `main` and write the new hash here.
+First read on 2026-12-14 at `33f3621` (PR 6 branch). Since then PRs 6, 7 (board.json), 8, 9 (README standard), 10 (repo naming), 11 and 12 (projects tag their own releases) merged. No conflict with the Payload box or recorded decisions. Accepted: board.json format, Sonnet helper default, repo naming (renames stay the owner's call), release tagging by the project once merged and checks pass.
+
+Sync steps are in field manual section 13.
