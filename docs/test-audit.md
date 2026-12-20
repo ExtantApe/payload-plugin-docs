@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 2026-12-20: thin-suite pass
+
+Tests only, no `src/` changes. Added `test/pure.test.ts`, 30 tests that need no database: lint kinds, `asRead`, `textOf`, `slugOf`, `bodyHash`, `DocsError`, `configOf`, `pageText`, and the shape and access of `docsPlugin` and `docsCollection`. Two mutations in a copy of the source (versions kept per page, index fields) were caught.
+
+Found while reading: the lint's code-span check builds a regular expression from the page slug without escaping it, so a slug such as `a(b` throws during lint and `x.y` acts as a wildcard. Not pinned in a test; a separate fix PR is open for Michael.
+
+This run was in the cloud because no device was linked.
+
 ## 2026-12-13: 14-day check
 
 Nothing in `src/` or `test/` changed since the last entry, which added the four refusal tests and the duplicate-name check released in 0.1.1. The new `docs/contracts/docs-sources.md` and README sections were checked against the tests:
