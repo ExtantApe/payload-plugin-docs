@@ -60,7 +60,7 @@ export function lint(o: Resolved, raw: string): LintHit[] {
     if (allowed(s)) continue
     const re = new RegExp(`(^|[^\\w-])${s.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&')}(?=$|[^\\w-])`, 'i')
     if ((s.includes('-') || s.includes('_') || /[a-z][A-Z]/.test(s)) && re.test(text)) hits.push({ kind: 'collection or field name', text: s })
-    else if (new RegExp('`' + s + '`').test(text)) hits.push({ kind: 'collection or field name', text: s })
+    else if (text.includes('`' + s + '`')) hits.push({ kind: 'collection or field name', text: s })
   }
   return hits
 }
