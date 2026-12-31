@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 (2026-12-31)
+
+**This is not a security release. Hosts don't need to change anything.**
+
+- The publish-time lint no longer crashes on a page slug that contains regular expression characters.
+
 ## 0.1.1 (2026-11-29)
 
 **This is not a security release. Hosts don't need to change anything.**
